@@ -15,17 +15,17 @@ import FuzzyText from "./ui/fuzzytext";
     { text: "virginia", className: "text-white" },
   ];
   const wordsLine2 = [
-    { text: "current" },
-    { text: "fullstack" },
-    { text: "dev" },
+    { text: "devops" },
+    { text: "associate" },
     { text: "@" },
-    { text: "thecourseforum", className: "text-white" },
+    { text: "fannie", className: "text-white"},
+    { text: "mae,", className: "text-white" },
     { text: "&" },
     { text: "prev" },
-    { text: "devops" },
-    { text: "@" },
-    { text: "fannie", className: "text-white" },
-    { text: "mae", className: "text-white" },
+    { text: "fullstack" },
+    { text: "dev" },
+    { text: "@", className: "text-white" },
+    { text: "thecourseforum", className: "text-white" },
   ];
   const project = [
     { text: "see"},
@@ -34,19 +34,19 @@ import FuzzyText from "./ui/fuzzytext";
   ]
 
   const mobileLine2 = [
-    { text: "current" },
-    { text: "fullstack" },
-    { text: "dev" },
+    { text: "devops" },
+    { text: "associate" },
     { text: "@" },
-    { text: "thecourseforum,", className: "text-white" },
+    { text: "fannie", className: "text-white"},
+    { text: "mae,", className: "text-white" },
   ]
   
   const mobileLine3 = [
     { text: "prev" },
-    { text: "devops" },
-    { text: "@" },
-    { text: "fannie", className: "text-white" },
-    { text: "mae", className: "text-white" },
+    { text: "fullstack" },
+    { text: "dev" },
+    { text: "@"},
+    { text: "thecourseforum", className: "text-white" },
   ]
   
   
