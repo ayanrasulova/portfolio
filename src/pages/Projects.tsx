@@ -100,7 +100,7 @@ const projects = [
     description: "more projects coming soon...",
     image: temp,
     image2: temp,
-    tags: [],
+    tags: ["more projects soon..."],
     devpost: "",
     hasLink: false,
   },
