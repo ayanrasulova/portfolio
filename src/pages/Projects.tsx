@@ -35,6 +35,16 @@ const projects = [
     hasLink: true,
   },
   {
+    index: 2,
+    name: "a goodman is dead",
+    description: "completed singleplayer godot game",
+    image: detectiveGame,
+    image2: detectiveGame,
+    tags: ["Godot, GDScript, Aseprite, Writing"],
+    devpost: "",
+    hasLink: false,
+  },
+  {
     index: 3,
     name: "big iron",
     description: "computer-vision powered prosthetic limb (<$40 budget)",
@@ -82,16 +92,6 @@ const projects = [
     image2: terminal,
     tags: ["Linux", "Bash", "Networking", "Docker"],
     devpost: "https://github.com/ayanrasulova/pixel-car-game",
-    hasLink: false,
-  },
-  {
-    index: 2,
-    name: "a goodman is dead",
-    description: "completed singleplayer godot game",
-    image: detectiveGame,
-    image2: detectiveGame,
-    tags: ["Godot, GDScript, Aseprite, Writing"],
-    devpost: "",
     hasLink: false,
   },
   {
