@@ -19,6 +19,7 @@ import posturepalThumb from "../assets/projects/thumbnailposturepal.png"
 import gamePreview from "../assets/projects/gamepreview.jpg"
 
 import terminal from "../assets/projects/terminal.jpg"
+import detectiveGame from "../assets/projects/detectivegame.gif"
 
 
 const projects = [
@@ -82,6 +83,26 @@ const projects = [
     devpost: "https://github.com/ayanrasulova/pixel-car-game",
     hasLink: false,
   },
+  {
+    index: 7,
+    name: "a goodman is dead",
+    description: "completed singleplayer godot game",
+    image: detectiveGame,
+    image2: detectiveGame,
+    tags: ["Godot, GDScript, Aseprite, Writing"],
+    devpost: "",
+    hasLink: false,
+  },
+  {
+    index: 8,
+    name: "placeholder project",
+    description: "project details coming soon",
+    image: gamePreview,
+    image2: gamePreview,
+    tags: ["Placeholder"],
+    devpost: "",
+    hasLink: false,
+  },
 
 ];
 
@@ -99,10 +120,10 @@ const Projects = () => {
                 <p className = "text-center pl-2 pr-2 md:pl-25 md:pr-25 mt-2 mb-5 text-neutral-400"> highlights from hackathons & independent work </p>
                 
 
-                <div className = "pb-20 container mx-auto max-w-5xl">
+                <div className = "pb-20 container mx-auto max-w-7xl">
 
                 {/* displaying projects */}
-                  <div className = "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-6">
+                  <div className = "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-6">
 
                     {projects.map((project, key) => (
                       <div key={key} 
