@@ -19,13 +19,14 @@ import posturepalThumb from "../assets/projects/thumbnailposturepal.png"
 import gamePreview from "../assets/projects/gamepreview.jpg"
 
 import terminal from "../assets/projects/terminal.jpg"
+import temp from "../assets/projects/horse_loop_punctuation.gif"
 import detectiveGame from "../assets/projects/detectivegame.gif"
 
 
 const projects = [
   {
     index: 1,
-    name: "thistle",
+    name: "thistle (1st place)",
     description: "turning your hand movements into brushstrokes with computer vision (first place overall winner girls who hack 2025)",
     image: thistleImg,
     image2: thistleThumb, 
@@ -34,7 +35,7 @@ const projects = [
     hasLink: true,
   },
   {
-    index: 2,
+    index: 3,
     name: "big iron",
     description: "computer-vision powered prosthetic limb (<$40 budget)",
     image: bigironImg,
@@ -44,8 +45,8 @@ const projects = [
     hasLink: true,
   },
   {
-    index: 3,
-    name: "doctor hoo",
+    index: 5,
+    name: "doctor hoo (1st place)",
     description: "user-friendly medical chatbot for uva's health department (first place health track hoohacks 2024)",
     image: doctorhooImg,
     image2: doctorhooThumb,
@@ -64,7 +65,7 @@ const projects = [
     hasLink: true,
   },
   {
-    index: 5,
+    index: 6,
     name: "work in progress game",
     description: "coming soon... currently in development :)",
     image: gamePreview,
@@ -74,7 +75,7 @@ const projects = [
     hasLink: false,
   },
   {
-    index: 6,
+    index: 7,
     name: "homelab",
     description: "homelab running ubuntu distro, with file & media storage, self hosting, identity & access management",
     image: terminal,
@@ -84,7 +85,7 @@ const projects = [
     hasLink: false,
   },
   {
-    index: 7,
+    index: 2,
     name: "a goodman is dead",
     description: "completed singleplayer godot game",
     image: detectiveGame,
@@ -95,11 +96,11 @@ const projects = [
   },
   {
     index: 8,
-    name: "placeholder project",
-    description: "project details coming soon",
-    image: gamePreview,
-    image2: gamePreview,
-    tags: ["Placeholder"],
+    name: "coming soon...",
+    description: "more projects coming soon...",
+    image: temp,
+    image2: temp,
+    tags: [],
     devpost: "",
     hasLink: false,
   },
