@@ -37,7 +37,7 @@ const projects = [
   {
     index: 2,
     name: "a goodman is dead",
-    description: "completed singleplayer godot game",
+    description: "singleplayer noir murder-mystery narrative game",
     image: detectiveGame,
     image2: detectiveGame,
     tags: ["Godot, GDScript, Aseprite, Writing"],
