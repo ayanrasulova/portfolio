@@ -71,11 +71,11 @@ const HeroText = () => {
                 <div className = "flex flex-col items-center"> 
                     
                      <div className = "items-center mt-3">
-                         <TypewriterEffect words={wordsLine1} className="text-2xl text-neutral-400" continue/>
+                         <TypewriterEffect words={wordsLine1} className="text-xl text-neutral-400" continue/>
                     </div>
 
                     <div className = "items-center">
-                         <TypewriterEffect words={wordsLine2} className="text-2xl text-neutral-400" delay = {2.7}/>
+                         <TypewriterEffect words={wordsLine2} className="text-xl text-neutral-400" delay = {2.7}/>
                     </div>
 
                     <div className = " absolute text-sm  pt-3 mt-24 "> 
