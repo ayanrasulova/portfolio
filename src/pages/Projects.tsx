@@ -40,9 +40,9 @@ const projects = [
     description: "singleplayer noir murder-mystery narrative game",
     image: detectiveGame,
     image2: detectiveGame,
-    tags: ["Godot, GDScript, Aseprite, Writing"],
-    devpost: "",
-    hasLink: false,
+    tags: ["Godot", "GDScript", "Aseprite", "Writing"],
+    devpost: "https://github.com/ayanrasulova/a-goodman-is-dead",
+    hasLink: true,
   },
   {
     index: 3,
