@@ -64,7 +64,7 @@ const HeroText = () => {
                     >
                     hi, i'm ayan
                 </FuzzyText> */}
-                <h1 className="text-5xl font-bold tracking-tight text-white">
+                <h1 className="text-7xl font-bold tracking-tight text-white">
                     hi, i'm ayan
                 </h1>
 
