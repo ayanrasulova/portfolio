@@ -64,18 +64,18 @@ const HeroText = () => {
                     >
                     hi, i'm ayan
                 </FuzzyText> */}
-                <h1 className="text-7xl font-bold tracking-tight text-white">
+                <h1 className="text-5xl font-bold tracking-tight text-white">
                     hi, i'm ayan
                 </h1>
 
                 <div className = "flex flex-col items-center"> 
                     
                      <div className = "items-center mt-3">
-                         <TypewriterEffect words={wordsLine1} className="text-xl text-neutral-400" continue/>
+                         <TypewriterEffect words={wordsLine1} className=" text-neutral-400" continue/>
                     </div>
 
                     <div className = "items-center">
-                         <TypewriterEffect words={wordsLine2} className="text-xl text-neutral-400" delay = {2.7}/>
+                         <TypewriterEffect words={wordsLine2} className=" text-neutral-400" delay = {2.7}/>
                     </div>
 
                     <div className = " absolute text-sm  pt-3 mt-24 "> 
