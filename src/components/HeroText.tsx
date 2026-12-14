@@ -58,12 +58,15 @@ const HeroText = () => {
             {/* desktop */}
             <div className = "mt-50 flex-col justify-center hidden items-center lg:flex lg:px-15 "> {/* not using c-space so left aligned, justify start + padding on larger screens */}
   
-                <FuzzyText 
+                {/* <FuzzyText 
                     baseIntensity={0.06}
                     enableHover={false}
                     >
                     hi, i'm ayan
-                </FuzzyText>
+                </FuzzyText> */}
+                <h1 className="text-5xl font-bold tracking-tight text-white">
+                    hi, i'm ayan
+                </h1>
 
                 <div className = "flex flex-col items-center"> 
                     
