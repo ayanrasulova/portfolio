@@ -26,22 +26,22 @@ import detectiveGame from "../assets/projects/detectivegame.gif"
 const projects = [
   {
     index: 1,
-    name: "thistle (1st place)",
-    description: "turning your hand movements into brushstrokes with computer vision (first place overall winner girls who hack 2025)",
-    image: thistleImg,
-    image2: thistleThumb, 
-    tags: ["React", "Python", "Bootstrap", "CSS", "Flask", "Javascript", "Mediapipe", "Node.JS", "OpenCV"],
-    devpost: "https://devpost.com/software/thistle-m0so3n",
-    hasLink: true,
-  },
-  {
-    index: 2,
     name: "a goodman is dead",
     description: "singleplayer noir murder-mystery narrative game",
     image: detectiveGame,
     image2: detectiveGame,
     tags: ["Godot", "GDScript", "Aseprite", "Writing"],
     devpost: "https://github.com/ayanrasulova/a-goodman-is-dead",
+    hasLink: true,
+  },
+  {
+    index: 2,
+    name: "thistle (1st place)",
+    description: "turning your hand movements into brushstrokes with computer vision (first place overall winner girls who hack 2025)",
+    image: thistleImg,
+    image2: thistleThumb, 
+    tags: ["React", "Python", "Bootstrap", "CSS", "Flask", "Javascript", "Mediapipe", "Node.JS", "OpenCV"],
+    devpost: "https://devpost.com/software/thistle-m0so3n",
     hasLink: true,
   },
   {
@@ -55,7 +55,7 @@ const projects = [
     hasLink: true,
   },
   {
-    index: 5,
+    index: 4,
     name: "doctor hoo (1st place)",
     description: "user-friendly medical chatbot for uva's health department (first place health track hoohacks 2024)",
     image: doctorhooImg,
@@ -65,7 +65,7 @@ const projects = [
     hasLink: true,
   },
   {
-    index: 4,
+    index: 5,
     name: "posturepal",
     description: "the smart, wearable posture assistant that uses imu technology to track and correct posture in real-time.",
     image: posturepalImg,
