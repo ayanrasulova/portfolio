@@ -70,7 +70,7 @@ const HeroText = () => {
 
                 <div className = "flex flex-col items-center"> 
                     
-                     <div className = "items-center mt-3">
+                     <div className = "items-center mt-5">
                          <TypewriterEffect words={wordsLine1} className=" text-neutral-400" continue/>
                     </div>
 
