@@ -19,7 +19,7 @@ import posturepalThumb from "../assets/projects/thumbnailposturepal.png"
 import gamePreview from "../assets/projects/gamepreview.jpg"
 
 import terminal from "../assets/projects/terminal.jpg"
-import temp from "../assets/projects/horse_loop_punctuation.gif"
+import temp from "../assets/projects/loading.gif"
 import detectiveGame from "../assets/projects/detectivegame.gif"
 
 
