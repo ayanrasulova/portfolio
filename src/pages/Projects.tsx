@@ -131,7 +131,7 @@ const Projects = () => {
                       className = "group rounded-xl bg-darkerbackground overflow-hidden"> 
                         
                         {/* project titles */}
-                        <div className = "mx-4 my-3 text-white text-xl object-cover transition-transform duration-500 group-hover:scale-101 w-full height-full"> {project.name} </div>
+                        <div className = "mx-4 my-3 text-white object-cover transition-transform duration-500 group-hover:scale-101 w-full height-full"> {project.name} </div>
                         
                         {project.hasLink ? (
                           <LinkPreview
