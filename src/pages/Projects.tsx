@@ -30,7 +30,7 @@ const projects = [
     description: "singleplayer noir murder-mystery narrative game",
     image: detectiveGame,
     image2: detectiveGame,
-    tags: ["Godot", "GDScript", "Aseprite", "Writing"],
+    tags: ["Godot", "GDScript", "Aseprite", "Writing", "Debugging"],
     devpost: "https://funderful.itch.io/a-goodman-is-dead",
     hasLink: true,
   },
