@@ -31,7 +31,7 @@ const projects = [
     image: detectiveGame,
     image2: detectiveGame,
     tags: ["Godot", "GDScript", "Aseprite", "Writing"],
-    devpost: "https://github.com/ayanrasulova/a-goodman-is-dead",
+    devpost: "https://funderful.itch.io/a-goodman-is-dead",
     hasLink: true,
   },
   {

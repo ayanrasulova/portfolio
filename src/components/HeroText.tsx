@@ -52,11 +52,11 @@ import FuzzyText from "./ui/fuzzytext";
   
 const HeroText = () => {
     return ( // added pt-30 for space from top, going to try to change the font size             
-        <div className="z-10 mt-15 md:mt-32 items-center text-center  rounded-3xl bg-clip-text pl-0 ml-0"> 
+        <div className="z-10 mx-auto mt-15 w-[23rem] max-w-full rounded-3xl bg-clip-text text-center md:mt-32 lg:mx-0 lg:mt-0 lg:w-[42rem] lg:text-left">
 
 
             {/* desktop */}
-            <div className = "mt-50 flex-col justify-center hidden items-center lg:flex lg:px-15 "> {/* not using c-space so left aligned, justify start + padding on larger screens */}
+            <div className = "hidden flex-col items-start justify-center lg:flex">
   
                 {/* <FuzzyText 
                     baseIntensity={0.06}
@@ -64,21 +64,21 @@ const HeroText = () => {
                     >
                     hi, i'm ayan
                 </FuzzyText> */}
-                <h1 className="text-5xl font-bold tracking-tight text-white">
+                <h1 className="text-left text-5xl font-bold tracking-tight text-white">
                     ion
                 </h1>
 
-                <div className = "flex flex-col items-center"> 
+                <div className = "flex flex-col items-start"> 
                     
-                     <div className = "items-center mt-5">
+                     <div className = "mt-5">
                          <TypewriterEffect words={wordsLine1} className=" text-neutral-400" continue/>
                     </div>
 
-                    <div className = "items-center">
+                    <div>
                          <TypewriterEffect words={wordsLine2} className=" text-neutral-400" delay = {2.7}/>
                     </div>
 
-                    <div className = " absolute text-sm  pt-3 mt-24 "> 
+                    <div className = "mt-6 text-sm"> 
                         {/* <button className = "text-sm  hover:bg-neutral-300 hover:text-navbar text-neutral-300 rounded shadow p-1.5 mt-4"> see my projects </button> */}
                         <a href="/projects"><InteractiveHoverButton>see my projects</InteractiveHoverButton></a>
                     </div>                    
@@ -87,26 +87,26 @@ const HeroText = () => {
 
 
             {/* mobile */}
-            <div className ="padded-box flex flex-col items-center text-center mt-5 space-y-0.3 lg:hidden"> {/* c-space */}
+            <div className ="padded-box mt-5 flex flex-col items-center space-y-0.3 text-center lg:hidden">
                 <h1 className="mt-50 text-5xl font-bold tracking-tight text-white">
                     ion
                 </h1>
 
-                <div className = "flex flex-col pt-3 items-center"> 
+                <div className = "flex flex-col items-center pt-3"> 
 
-                    <div className = "items-center text-sm mt-2">
+                    <div className = "mt-2 text-sm">
                          <TypewriterEffect words={wordsLine1} className=" text-neutral-400" continue/>
                     </div>
 
-                    <div className = "items-center pt-1.5 text-sm">
+                    <div className = "pt-1.5 text-sm">
                          <TypewriterEffect words={mobileLine2} className=" text-neutral-400" delay = {2.7} continue/>
                     </div>
 
-                    <div className = "items-center text-sm">
+                    <div className = "text-sm">
                          <TypewriterEffect words={mobileLine3} className=" text-neutral-400" delay = {5.4}/>
                     </div>
 
-                    <div className = " text-sm absolute pt-9 mt-15 "> 
+                    <div className = "absolute mt-15 pt-9 text-sm">
                         <a href = "/projects"> <InteractiveHoverButton>see my projects</InteractiveHoverButton> </a> 
                     </div>   
 

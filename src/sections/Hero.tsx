@@ -9,7 +9,7 @@ import { motion } from 'framer-motion'
 const Hero = () => {
   return ( 
     // previous className (below): "flex items-start md:items-start min-h-screen overflow-hidden "
-    <section className = "relative flex flex-col bg-darkerbackground min-h-screen overscroll-none noscroll px-5 sm:px-8 lg:px-16"> 
+    <section className = "relative flex min-h-screen flex-col items-center bg-darkerbackground overscroll-none noscroll px-5 sm:px-10 lg:flex-row lg:items-center lg:justify-start lg:px-15">
     {/* <div h-screen max-h-screen><Spotlight /> </div> */}
 
     <HeroText />
