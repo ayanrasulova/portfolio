@@ -65,7 +65,7 @@ const HeroText = () => {
                     hi, i'm ayan
                 </FuzzyText> */}
                 <h1 className="text-5xl font-bold tracking-tight text-white">
-                    hi, i'm ayan
+                    ion
                 </h1>
 
                 <div className = "flex flex-col items-center"> 
@@ -89,7 +89,7 @@ const HeroText = () => {
             {/* mobile */}
             <div className ="padded-box flex flex-col items-center text-center mt-5 space-y-0.3 lg:hidden"> {/* c-space */}
                 <h1 className="mt-50 text-5xl font-bold tracking-tight text-white">
-                    hi, i'm ayan
+                    ion
                 </h1>
 
                 <div className = "flex flex-col pt-3 items-center"> 
